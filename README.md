@@ -212,7 +212,7 @@ Through the combination of software engineering, execution tracing, visualizatio
 
 ## 📜 License
 
-To be determined.
+MIT License.
 
 ---
 
